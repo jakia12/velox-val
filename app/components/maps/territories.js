@@ -242,7 +242,15 @@ export const TERRITORIES_BY_STATE = {
       key: "FL_FIRST_COAST",
       label: "First Coast",
       type: "FRANCHISE",
-      counties: ["Duval", "St. Johns", "Nassau", "Clay"],
+      counties: [
+        "Duval",
+        "St. Johns",
+        "Nassau",
+        "Clay",
+        "Volusia",
+        "Flagler",
+        "Seminole",
+      ],
       url: "https://veloxval.com/service-areas/florida/firstcoast/",
     },
     {
